@@ -1,0 +1,19 @@
+.stats {
+  background-color: $color-white;
+
+  &__item {
+    padding: 2rem 1rem;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+  }
+
+  &__number {
+    font-size: 2rem;
+    color: $color-primary;
+    margin-bottom: 0.5rem;
+  }
+
+  &__label {
+    margin: 0;
+  }
+}

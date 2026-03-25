@@ -1,0 +1,9 @@
+.cta {
+  background-color: $color-dark;
+  color: $color-white;
+
+  &__title,
+  &__text {
+    color: $color-white;
+  }
+}

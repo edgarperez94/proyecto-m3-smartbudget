@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  background-color: #1f2933;
+  padding: 16px;
+}
+.header__logo {
+  color: white;
+  font-size: 24px;
+}
+
+.footer {
+  background-color: #1f2933;
+  padding: 16px;
+  text-align: center;
+}
+.footer__text {
+  color: white;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 40px 20px;
+  text-align: center;
+}
+.hero__title {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+.hero__text {
+  font-size: 18px;
+  color: #555;
+}
+
+.benefits {
+  padding: 20px;
+}
+.benefits__item {
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+}
+.benefits__title {
+  font-size: 20px;
+  margin-bottom: 8px;
+}/*# sourceMappingURL=main.css.map */

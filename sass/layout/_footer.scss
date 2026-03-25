@@ -1,0 +1,9 @@
+.footer {
+  padding: 2rem 0;
+  background-color: #111827;
+
+  &__text {
+    color: $color-white;
+    margin: 0;
+  }
+}

@@ -1,0 +1,14 @@
+.benefits {
+  padding: 20px;
+
+  &__item {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  &__title {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+}

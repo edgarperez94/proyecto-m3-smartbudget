@@ -1,0 +1,14 @@
+.feature-card {
+  border: none;
+  border-radius: $radius-md;
+  box-shadow: $shadow-soft;
+
+  &__title {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  &__text {
+    margin-bottom: 0;
+  }
+}
